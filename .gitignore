@@ -1,0 +1,6 @@
+# Private artifacts & logs
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store

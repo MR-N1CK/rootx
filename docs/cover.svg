@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title desc">
+<title id="title">ROOTX project cover</title><desc id="desc">Persistence techniques and defensive analysis</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#10243a"/></linearGradient><linearGradient id="line"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#29445d" stroke-opacity=".35"/></pattern></defs>
+<rect width="1280" height="480" fill="url(#bg)"/><rect width="1280" height="480" fill="url(#grid)"/><path d="M0 0h1280" stroke="url(#line)" stroke-width="8"/>
+<g fill="none" stroke="#22d3ee" stroke-opacity=".28"><circle cx="1080" cy="240" r="146"/><circle cx="1080" cy="240" r="101"/><circle cx="1080" cy="240" r="56"/><path d="M890 240h380M1080 50v380"/></g><circle cx="1080" cy="240" r="8" fill="#22d3ee"/><path d="M1000 160l80 80 110-95" stroke="#818cf8" stroke-width="3" fill="none"/>
+<text x="72" y="98" fill="#67e8f9" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">LINUX RESEARCH</text>
+<text x="68" y="235" fill="#f8fafc" font-family="Arial,sans-serif" font-size="82" font-weight="700">ROOTX</text>
+<text x="73" y="301" fill="#bfcede" font-family="Arial,sans-serif" font-size="28">Persistence techniques and defensive analysis</text>
+<rect x="72" y="362" width="180" height="44" rx="22" fill="#15364c" stroke="#2d6579"/><text x="162" y="390" text-anchor="middle" fill="#b9f5ff" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2">SHOWCASE</text>
+<text x="1195" y="401" text-anchor="end" fill="#7b94a9" font-family="Arial,sans-serif" font-size="17">MR-N1CK / FIELD NOTES</text></svg>

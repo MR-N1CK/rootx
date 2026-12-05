@@ -1,3 +1,7 @@
+<p align="center"><img src="docs/cover.svg" alt="RootX Linux persistence research cover" width="100%"></p>
+
+**Visual guide:** The cover is an editorial project graphic. The technique mapping below explains the research. A new evidence walkthrough will be made from supplied lab artifacts only.
+
 # 👻 RootX — Linux In-Memory Persistence & Anti-Forensics Lab
 
 [![Language](https://img.shields.io/badge/Language-Bash%20%7C%20Linux%20Internals-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
@@ -5,6 +9,9 @@
 [![Techniques](https://img.shields.io/badge/Persistence-65%2B%20Techniques-red?style=for-the-badge)](https://attack.mitre.org)
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-Defense%20Evasion-orange?style=for-the-badge)](https://attack.mitre.org)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+
+> [!NOTE]
+> **Documentation showcase.** This repository contains architecture notes and existing demonstration media. It does not include the executable research modules described below. The media is historical reference material; it is not a reproducible result from this repository.
 
 An advanced offensive and defensive research framework demonstrating **65+ specialized Linux persistence vectors**, **memory-only payload residency**, **process masquerading**, and **anti-forensic log hygiene**.
 
@@ -60,29 +67,15 @@ flowchart TD
 
 ---
 
-## 🔬 Lab Usage (Authorized Research Only)
+## 🔬 Repository Scope
 
-```bash
-# Clone the showcase repository
-git clone https://github.com/Mr-N1ck/rootx.git
-cd rootx
-
-# Inspect available persistence modules
-chmod +x worm-4.sh
-./worm-4.sh --help
-```
+Read the architecture and technique mapping below, then inspect the existing PoC images and video. No runnable module is distributed in this repository.
 
 ---
 
 ## 🎥 Proof of Concept & Artifact Verification
 
-> **Note:** Screenshots, detection logs from Wazuh/auditd, and execution recordings are documented in [`docs/`](docs/) and [`poc/`](poc/).
-
-![RootX Live Demonstration](docs/demo.gif)
-
-### 📊 Demonstration Artifacts
-- **High-Resolution Terminal Capture:** [`docs/preview.png`](docs/preview.png)
-- **High-Definition Demo Video:** [`docs/demo.mp4`](docs/demo.mp4)
+The replacement walkthrough will pair one documented technique with its observable defensive evidence. It will be produced from supplied lab artifacts; this repository contains no runnable modules.
 
 *1. Victim Endpoint — Implant Deployment & Persistence Hooking:*
 ```text
